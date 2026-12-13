@@ -1,163 +1,86 @@
-<!-- Profile README for NehemiahLimo/NehemiahLimo -->
-<!-- Visual direction: midnight navy · electric cyan · violet · AWS amber -->
+<!-- ARCHITECT.OS — GitHub profile -->
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=rect&amp;height=220&amp;color=0:080D12,60:064E3B,100:080D12&amp;text=NEHEMIAH%20LIMO&amp;fontColor=FFFFFF&amp;fontSize=48&amp;desc=ARCHITECT.OS%20%2F%20DESIGN.%20BUILD.%20ORCHESTRATE.&amp;descSize=16&amp;descAlignY=72" alt="ARCHITECT.OS — Nehemiah Limo" /></p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;pause=1000&amp;color=34D399&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Solutions+Architect;AWS+Community+Builder;Cloud+%7C+Platforms+%7C+Intelligence" alt="Solutions Architect, AWS Community Builder" /></p>
+<p align="center"><a href="https://github.com/NehemiahLimo?tab=repositories">REPOSITORIES</a> · <a href="https://medium.com/@limocheburet">FIELD NOTES</a> · <a href="https://github.com/NehemiahLimo">GITHUB</a></p>
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=290&amp;color=0:020617,40:312E81,75:0E7490,100:22D3EE&amp;text=NEHEMIAH%20LIMO&amp;fontSize=54&amp;fontColor=FFFFFF&amp;fontAlignY=36&amp;desc=Ideas%20to%20architecture.%20Architecture%20to%20impact.&amp;descSize=19&amp;descAlignY=56&amp;animation=fadeIn" alt="Nehemiah Limo — Ideas to architecture. Architecture to impact." />
-</p>
+## `~/architect $ whoami`
 
-<div align="center">
+**I design systems that turn business intent into engineering reality.**
 
-<a href="https://github.com/NehemiahLimo">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=2800&amp;pause=1200&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=720&amp;height=48&amp;lines=Solutions+Architect+%7C+AWS+Community+Builder;Designing+for+scale.+Building+for+people.;Cloud+%E2%80%A2+Kubernetes+%E2%80%A2+DevOps;Exploring+AI+Agents+%26+MCP" alt="Solutions Architect and AWS Community Builder. Cloud, Kubernetes, DevOps, AI Agents and MCP." />
-</a>
-
-<p>
-  <img src="https://img.shields.io/badge/SOLUTIONS_ARCHITECT-22D3EE?style=for-the-badge&amp;labelColor=0F172A" alt="Solutions Architect" />
-  <img src="https://img.shields.io/badge/AWS_COMMUNITY_BUILDER-FF9900?style=for-the-badge&amp;labelColor=0F172A" alt="AWS Community Builder" />
-  <img src="https://img.shields.io/badge/NAIROBI,_KENYA-A78BFA?style=for-the-badge" alt="Nairobi, Kenya" />
-</p>
-
-<a href="#-the-person-behind-the-platforms">About</a> &nbsp; / &nbsp;
-<a href="#-on-my-radar">Focus</a> &nbsp; / &nbsp;
-<a href="#-my-build-stack">Tech stack</a> &nbsp; / &nbsp;
-<a href="https://github.com/NehemiahLimo?tab=repositories">Projects</a> &nbsp; / &nbsp;
-<a href="https://medium.com/@limocheburet">Writing</a>
-
-</div>
-
-<br />
-
-## 👋 The person behind the platforms
-
-**I connect business ambition with the engineering that makes it possible.**
-
-I'm Nehemiah, a **Solutions Architect and AWS Community Builder** from Kenya. With a background in software engineering, I work across cloud architecture, enterprise integration, and DevOps—turning complex requirements into systems people can build, run, and grow.
-
-I care about thoughtful design, dependable delivery, and making technical ideas easier to understand. You'll find me building on AWS, exploring Kubernetes, automating workflows, and sharing what I learn along the way.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3>☁️ Architect with intent</h3>
-<p>Secure, scalable cloud systems grounded in real business needs. Reliability, cost, and clarity are part of the design.</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>⚡ Build with momentum</h3>
-<p>Hands-on engineering, repeatable infrastructure, and automated delivery that move ideas into working solutions.</p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>🤖 Explore what's next</h3>
-<p>AI agents, MCP servers, and platform engineering—with a focus on practical ways to connect tools and simplify work.</p>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>✍️ Share the journey</h3>
-<p>Technical writing and community learning that turn experiments, architecture decisions, and lessons into useful knowledge.</p>
-
-</td>
-</tr>
-</table>
-
-<br />
-
-## 🔭 On my radar
+Solutions Architect, software engineer and AWS Community Builder from Kenya. My interests span cloud architecture, enterprise integration, platform engineering and intelligent automation.
 
 ```yaml
-cloud:       Enterprise AWS architecture
-platforms:   Kubernetes & platform engineering
-automation:  Infrastructure as code & CI/CD
-intelligence: AI agents & MCP servers
-engineering: Enterprise integration & cloud security
-community:   Technical writing & shared learning
+architect:
+  name: Nehemiah Limo
+  location: Kenya
+  mission: Design. Build. Orchestrate.
+  principles:
+    - Security by design
+    - Simplicity over unnecessary complexity
+    - Reliability as a feature
+    - Automation with purpose
 ```
 
-<br />
+## 01 / System topology
 
-## 🧰 My build stack
+```mermaid
+flowchart TD
+    A[Business intent] --> B[Architecture decisions]
+    B --> C[Cloud and networking]
+    B --> D[Platforms and integration]
+    B --> E[Data and intelligence]
+    C --> F[Engineering and delivery]
+    D --> F
+    E --> F
+    F --> G[Business impact]
+    classDef core fill:#064e3b,stroke:#34d399,color:#ffffff
+    classDef module fill:#0f172a,stroke:#22d3ee,color:#ffffff
+    class A,B,F,G core
+    class C,D,E module
+```
 
-<p align="center"><strong>From the application layer to the cloud foundation.</strong></p>
+## 02 / Loaded modules
 
-<table align="center">
-<tr>
-<td align="center" width="50%">
-<h3>☁️ Cloud & DevOps</h3>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,githubactions&amp;theme=dark&amp;perline=5" alt="AWS, Docker, Kubernetes, Terraform, GitHub Actions" />
-<p><sub>AWS · Docker · Kubernetes<br />Terraform · GitHub Actions</sub></p>
-</td>
-<td align="center" width="50%">
-<h3>⚙️ Backend</h3>
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,dotnet&amp;theme=dark&amp;perline=4" alt="Java, Spring Boot, Node.js, .NET" />
-<p><sub>Java · Spring Boot<br />Node.js · .NET</sub></p>
-</td>
-</tr>
-<tr>
-<td align="center" width="50%">
-<h3>🎨 Frontend</h3>
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js&amp;theme=dark&amp;perline=4" alt="React, Next.js, TypeScript, JavaScript" />
-<p><sub>React · Next.js<br />TypeScript · JavaScript</sub></p>
-</td>
-<td align="center" width="50%">
-<h3>🗄️ Data</h3>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis&amp;theme=dark&amp;perline=3" alt="PostgreSQL, MySQL, Redis" />
-<p><sub>PostgreSQL · MySQL · Redis</sub></p>
-</td>
-</tr>
-</table>
+| Module | Toolkit |
+| :--- | :--- |
+| Cloud infrastructure | <img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes" alt="AWS Terraform Docker Kubernetes" /> |
+| Application runtime | <img src="https://skillicons.dev/icons?i=java,spring,nodejs,dotnet" alt="Java Spring Node.js .NET" /> |
+| Delivery | <img src="https://skillicons.dev/icons?i=git,gitlab,githubactions,jenkins" alt="Git GitLab GitHub Actions Jenkins" /> |
+| Data and events | <img src="https://skillicons.dev/icons?i=kafka,postgres,redis" alt="Kafka PostgreSQL Redis" /> |
+| Digital experiences | <img src="https://skillicons.dev/icons?i=react,nextjs,ts,vue" alt="React Next.js TypeScript Vue" /> |
+| Intelligent automation | AI agents · MCP · n8n |
 
-<p align="center">
-  <br />
-  <strong>Everyday essentials</strong><br /><br />
-  <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,maven&amp;theme=dark&amp;perline=6" alt="Git, GitHub, IntelliJ IDEA, VS Code, Postman, Maven" />
-</p>
+## 03 / Credentials
 
-<br />
+![AWS SAA](https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?style=flat-square)
+![AWS CCP](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=flat-square)
+![KCNA](https://img.shields.io/badge/CNCF-KCNA-326CE5?style=flat-square)
+![Azure](https://img.shields.io/badge/Microsoft-Azure_Fundamentals-0078D4?style=flat-square)
 
-## 📡 The GitHub pulse
+## 04 / Research and development
 
-<p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=NehemiahLimo&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0F172A&amp;title_color=22D3EE&amp;icon_color=A78BFA&amp;text_color=CBD5E1&amp;border_radius=16" alt="Nehemiah Limo's GitHub statistics" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NehemiahLimo&amp;layout=compact&amp;hide_border=true&amp;bg_color=0F172A&amp;title_color=22D3EE&amp;text_color=CBD5E1&amp;border_radius=16" alt="Languages used in Nehemiah Limo's public repositories" />
-</p>
+```text
+TRACK                                  MODE
+──────────────────────────────────────────────
+AWS Networking & Content Delivery      EXPLORING
+Kubernetes & Platform Engineering      BUILDING
+Agentic AI & MCP                        EXPERIMENTING
+Enterprise Integration                 ENGINEERING
+Technical Writing                       DOCUMENTING
+```
 
-<p align="center">
-  <a href="https://github.com/NehemiahLimo?tab=overview"><strong>Explore my contribution history on GitHub →</strong></a>
-</p>
+## 05 / Field notes
 
-<!-- Dynamic statistics and visual assets depend on their third-party providers. -->
+I share architecture decisions, technical experiments and lessons learned from building systems.
 
-<br />
+[Read my articles on Medium](https://medium.com/@limocheburet) · [Explore my repositories](https://github.com/NehemiahLimo?tab=repositories)
 
-## 🌍 Good ideas start with a conversation
+## 06 / Activity stream
 
-<p align="center">
-  Interested in <strong>cloud architecture, DevOps, Kubernetes, or AI agents</strong>?<br />
-  Explore my work, read a walkthrough, or join the conversation.
-</p>
+[View my GitHub contribution history](https://github.com/NehemiahLimo)
 
-<p align="center">
-  <a href="https://github.com/NehemiahLimo?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_CODE-0F172A?style=for-the-badge&amp;logo=github&amp;logoColor=22D3EE" alt="Explore my code on GitHub" /></a>
-  &nbsp;
-  <a href="https://medium.com/@limocheburet"><img src="https://img.shields.io/badge/READ_MY_STORIES-0F172A?style=for-the-badge&amp;logo=medium&amp;logoColor=A78BFA" alt="Read my stories on Medium" /></a>
-</p>
-
-<!-- Add an exact LinkedIn profile URL here when available. -->
-<!-- Feature selected projects here once their repository URLs are confirmed. -->
-
-<br />
-
-<p align="center">
-  <strong>Think clearly. Build thoughtfully. Keep learning.</strong><br />
-  <sub>From Nairobi, with curiosity. 🇰🇪</sub>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;section=footer&amp;height=120&amp;color=0:020617,40:312E81,75:0E7490,100:22D3EE" alt="Navy, violet and cyan footer wave" />
-</p>
+---
+<p align="center"><code>END OF TRANSMISSION</code></p>
+<h3 align="center">Complexity is inevitable. Clarity is designed.</h3>
+<p align="center">Systems thinking · Engineering mindset · Kenya 🇰🇪</p>
+<p align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;section=footer&amp;height=100&amp;color=0:080D12,50:064E3B,100:080D12" alt="Footer" /></p>
